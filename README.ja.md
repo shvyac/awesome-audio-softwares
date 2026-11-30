@@ -32,6 +32,7 @@
 ### オープンソース / 無料
 
 - [Ardour](https://ardour.org/) - プロ向けオープンソース DAW。オーディオ/MIDI 録音・ミキシング・オートメーション、プラグインホスト（LV2、VST2/VST3、AU、LADSPA）。Linux / macOS / Windows。9.x 系（2026年2月の 9.0 から）で Region FX、ピアノロール編集、マルチタッチ対応、キー/スケール対応を追加。9.10 までポイントリリースが続いている。
+- [SoundCraft](https://getartcraft.com/apps/soundcraft) ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/storytold/soundcraft?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F29-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/storytold/soundcraft?style=flat) - ArtCraft チームが純 Rust でゼロから書いたオープンソース(Apache-2.0)の DAW。マルチトラック編集、プラグイン・センド・オートメーション付きミキサー、MIDI、録音、バウンス。macOS・Windows・Linux・FreeBSD とブラウザ(WebAssembly)で動作し、`soundcraft-cli mcp` で AI エージェントから操作可能。プレアルファ。 ([GitHub](https://github.com/storytold/soundcraft))
 - [LMMS](https://lmms.io/) - エレクトロニック向けオープンソース DAW。パターンシーケンス、ピアノロール、内蔵シンセ/エフェクト、VST/SoundFont。1.3 系はアルファ版（1.3.0-alpha.2、2026年9月）で安定版に向けて開発中。([GitHub](https://github.com/LMMS/lmms) ![GitHub stars](https://img.shields.io/github/stars/LMMS/lmms?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2020%2F07%2F04-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/LMMS/lmms?style=flat))
 - [Qtractor](https://qtractor.sourceforge.io/) - Qt ベースの Linux DAW。MIDI/オーディオ、JACK 親和のルーティング。
 - [Zrythm](https://www.zrythm.org/) - タイムライン編集・オートメーション・LV2/VST/CLAP 対応の現代的 GPL DAW。v2（C++/Qt で書き直し）は 2026 年時点でアルファテスト中。
