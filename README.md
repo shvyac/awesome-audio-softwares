@@ -118,6 +118,7 @@ Real-time visuals driven by audio or MIDI.
 - [Advanced Visualization Studio (AVS)](https://github.com/visbot/vis_avs) ![GitHub stars](https://img.shields.io/github/stars/visbot/vis_avs?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/visbot/vis_avs?style=flat) - Winamp visualization plugin by Nullsoft for building custom visual effect chains (open-sourced AVS 2.81d code).
 - [G-Force](https://www.soundspectrum.com/g-force/) - Music visualization plugin by Andy O'Meara (SoundSpectrum) known for detailed, organic 3D visuals.
 - [harmony_visualizer](https://github.com/Frieve-A/harmony_visualizer) ![GitHub stars](https://img.shields.io/github/stars/Frieve-A/harmony_visualizer?style=flat&label=%E2%AD%90) - Tool by Frieve-A for visualizing the harmony of MIDI input.
+- [Audio Visualizer Online](https://audiovisualizeronline.com/) - Free, zero-upload browser audio visualizer using Web Audio API, Canvas 2D, and WebCodecs to export 1080p MP4, 32-bit RGBA transparent PNG-in-MOV overlays, GIF, and vector SVG soundwaves (core container primitives MIT open-source on [GitHub](https://github.com/soler-yang/webcodecs-audio-visualizer-starter)).
 
 ---
 
