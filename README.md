@@ -17,6 +17,7 @@ A curated list of useful audio software — DAWs, editors, plugin hosts, open-so
 - [Audio analysis & metering](#audio-analysis--metering)
 - [DJ & live](#dj--live)
 - [Voice typing & text-to-speech](#voice-typing--text-to-speech)
+- [Keyboard sound feedback](#keyboard-sound-feedback)
 - [Infrastructure & I/O](#infrastructure--io)
 - [Libraries & frameworks](#libraries--frameworks)
 - [Related lists](#related-lists)
@@ -148,6 +149,12 @@ Spectrograms, MIR tools, loudness meters, and review utilities.
 
 - [Wispr Flow](https://wisprflow.ai/) - AI voice dictation that turns speech into polished text in any app; Mac, Windows, iPhone, and Android, with a free tier. *(closed source)*
 - [Speechify](https://speechify.com/) - Text-to-speech reader with 1,000+ voices in 60+ languages, adjustable speed, voice typing, and OCR scanning; Mac, Windows, iOS, Android, and browser extensions. *(closed source)*
+
+---
+
+## Keyboard sound feedback
+
+- [Klakk](https://tryklakk.com/en/keyboard-sounds/) - Plays mechanical keyboard sounds as you type on Windows or macOS. Preview 14 sounds in the browser. Three-day trial, then a one-time purchase per platform. *(closed source)*
 
 ---
 
