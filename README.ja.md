@@ -118,6 +118,7 @@ FX スイート、リスニング向けツール、処理チェーン。
 - [Advanced Visualization Studio (AVS)](https://github.com/visbot/vis_avs) ![](https://shvyac.github.io/b/visbot/vis_avs.svg) - Nullsoft による Winamp 用ビジュアライザ。独自エフェクトチェーンを構築可能（オープンソース化された AVS 2.81d のコード）。
 - [G-Force](https://www.soundspectrum.com/g-force/) - Andy O'Meara（SoundSpectrum）による人気ビジュアライザ。精巧で有機的な 3D ビジュアル。
 - [harmony_visualizer](https://github.com/Frieve-A/harmony_visualizer) ![](https://shvyac.github.io/b/Frieve-A/harmony_visualizer.svg) - Frieve-A による、MIDI 入力のハーモニー可視化ツール。
+- [MV Buddy](https://mvbuddy.com/guides/audio-visualizer) - ブラウザ上で MP3 から波形やスペクトラムの動画を作成。元の MP3 音声を再エンコードせずに MP4 に書き出せます（5 分・24 MB まで）。
 
 ---
 

@@ -121,6 +121,7 @@ Real-time visuals driven by audio or MIDI.
 - [G-Force](https://www.soundspectrum.com/g-force/) - Music visualization plugin by Andy O'Meara (SoundSpectrum) known for detailed, organic 3D visuals.
 - [harmony_visualizer](https://github.com/Frieve-A/harmony_visualizer) ![](https://shvyac.github.io/b/Frieve-A/harmony_visualizer.svg) - Tool by Frieve-A for visualizing the harmony of MIDI input.
 - [Audio Visualizer Online](https://audiovisualizeronline.com/) - Free, zero-upload browser audio visualizer using Web Audio API, Canvas 2D, and WebCodecs to export 1080p MP4, 32-bit RGBA transparent PNG-in-MOV overlays, GIF, and vector SVG soundwaves (core container primitives MIT open-source on [GitHub](https://github.com/soler-yang/webcodecs-audio-visualizer-starter)).
+- [MV Buddy](https://mvbuddy.com/guides/audio-visualizer) - Turn an MP3 into a waveform or spectrum video in the browser. Exports MP4 with the original MP3 audio, up to 5 minutes and 24 MB.
 
 ---
 
