@@ -158,6 +158,7 @@ FX スイート、リスニング向けツール、処理チェーン。
 - [JACK](https://jackaudio.org/) - プロ向け低レイテンシ音声接続キット。Linux スタジオグラフの中核として依然重要。
 - [PipeWire](https://pipewire.org/) - PulseAudio と JACK を置き換え/橋渡しできる現代的な Linux マルチメディアサーバー。
 - [SonoBus](https://sonobus.net/) - リモートセッションや共同作業向けの、低レイテンシ P2P ネットワーク音声ストリーミング（OSS、スタンドアロン/プラグイン）。最終リリースは v1.7.2（2023年12月）。([GitHub](https://github.com/sonosaurus/sonobus) ![](https://shvyac.github.io/b/sonosaurus/sonobus.svg))
+- [MicDrop](https://github.com/maskarauder/MicDrop) - Windows 11 のミックスを Wi-Fi 経由で最大4台のスマートフォン（Android・iPhone）に送り、音の違いを確認できるオープンソースのツール。PC 版と開発用ビルドは無料、ストア版は有料。
 
 ---
 

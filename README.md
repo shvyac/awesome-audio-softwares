@@ -162,6 +162,7 @@ Low-latency audio plumbing used under many Linux (and some cross-platform) tools
 - [JACK](https://jackaudio.org/) - Professional low-latency audio connection kit; still central to many Linux studio graphs.
 - [PipeWire](https://pipewire.org/) - Modern Linux multimedia server that can replace/bridge PulseAudio and JACK for apps and pro-audio graphs.
 - [SonoBus](https://sonobus.net/) - Open-source, low-latency peer-to-peer network audio streaming for remote jamming and collaboration; standalone and plugin. Last release v1.7.2 (Dec 2023). ([GitHub](https://github.com/sonosaurus/sonobus) ![](https://shvyac.github.io/b/sonosaurus/sonobus.svg))
+- [MicDrop](https://github.com/maskarauder/MicDrop) - Open-source audio bridge for checking a Windows 11 mix on up to four Android phones or iPhones over Wi-Fi. Free desktop and developer builds, paid store apps.
 
 ---
 
