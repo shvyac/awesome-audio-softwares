@@ -63,6 +63,7 @@ Multitrack or destructive editors for recording, cleanup, podcasts, and file wor
 - [Tenacity](https://tenacityaudio.org/) - Community fork of Audacity focused on libre defaults and plugin formats (VST, LV2, LADSPA, AU). Developed on Codeberg (GitHub is a read-only mirror); 1.3.5 (Jul 2026) adds native ASIO, Windows on ARM, and restored macOS builds. ([Codeberg](https://codeberg.org/tenacityteam/tenacity))
 - [Ocenaudio](https://www.ocenaudio.com/) - Free cross-platform audio editor with real-time effects preview, VST support, and a strong spectrogram view.
 - [PitchShiftLab](https://pitchshiftlab.com/) - Free browser-local WebAssembly audio pitch (±12 st, -31.77 ct 432 Hz), musical key, and pitch-locked BPM (0.5x–2.0x) tool with A/B loop and local WAV/MP3 export; zero server uploads, no signup.
+- [EasyAudio](https://easyaudio.org/) - Free browser audio editor for trimming, removing sections with crossfades, adding fades, and exporting audio or the audio track of videos as MP3 or WAV, with no sign-up.
 
 ---
 
