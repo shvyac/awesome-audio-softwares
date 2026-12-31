@@ -131,6 +131,7 @@ FX スイート、リスニング向けツール、処理チェーン。
 - [Spek](https://github.com/alexkay/spek) ![](https://shvyac.github.io/b/alexkay/spek.svg) - エンコードや転送確認向けの軽量オープンソース音響スペクトル解析（スペクトログラム）。最終リリースは 0.8.5（2023年）。旧ドメイン spek.cc は現在プロジェクトのサイトではない。
 - [Prism](https://github.com/Boof2015/prism) ![](https://shvyac.github.io/b/Boof2015/prism.svg) - スペクトラム、オシロ、ベクトルスコープ、スペクトログラム、VU、LUFS などを備えた無料 OSS メーター/ビジュアライザ（デスクトップアプリ、VST3/AU/CLAP プラグイン、ターミナル UI）。
 - [Vamp plugins](https://vamp-plugins.org/) - Sonic Visualiser などで使う音声特徴抽出プラグイン API/コレクション。
+- [Music AI Analyzer（英語）](https://musicaianalyzer.com/) - ブラウザ上でテンポと調を推定し、波形を表示する無料ツール。追加の AI 分析にはクレジットが必要。
 - [librosa](https://librosa.org/) - 音楽・音声解析向け Python ライブラリ（スペクトログラム、MFCC、onset/beat、MIR）。([GitHub](https://github.com/librosa/librosa) ![](https://shvyac.github.io/b/librosa/librosa.svg))
 - [aubio](https://aubio.org/) - onset・ピッチ・テンポ・ビート・MFCC 向け C/Python ライブラリと CLI。([GitHub](https://github.com/aubio/aubio) ![](https://shvyac.github.io/b/aubio/aubio.svg))
 - [Frieve's Sound Toolbox](https://github.com/Frieve-A/sound_toolbox) ![](https://shvyac.github.io/b/Frieve-A/sound_toolbox.svg) - Frieve-A によるブラウザ上のサウンド関連ツール集。プレビュープレーヤー、ABX テスター、デジタルサンプリングビジュアライザーなど。

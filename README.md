@@ -134,6 +134,7 @@ Spectrograms, MIR tools, loudness meters, and review utilities.
 - [Spek](https://github.com/alexkay/spek) ![](https://shvyac.github.io/b/alexkay/spek.svg) - Lightweight open-source acoustic spectrum analyser (spectrogram) for checking encodes and transfers. Last release 0.8.5 (2023); the former spek.cc domain no longer hosts the project.
 - [Prism](https://github.com/Boof2015/prism) ![](https://shvyac.github.io/b/Boof2015/prism.svg) - Free open-source meter/visualizer rack (spectrum, scope, vectorscope, spectrogram, VU, LUFS) as a desktop app, VST3/AU/CLAP plugins, and a terminal UI.
 - [Vamp plugins](https://vamp-plugins.org/) - Plugin API and collection for audio feature extraction used by Sonic Visualiser and related tools.
+- [Music AI Analyzer](https://musicaianalyzer.com/) - Free in-browser tempo and key estimation with a waveform view. Optional AI analysis uses credits.
 - [librosa](https://librosa.org/) - Python library for music and audio analysis (spectrograms, MFCCs, onset/beat, MIR pipelines). ([GitHub](https://github.com/librosa/librosa) ![](https://shvyac.github.io/b/librosa/librosa.svg))
 - [aubio](https://aubio.org/) - C/Python library and CLI tools for onset, pitch, tempo, beat, and MFCC analysis. ([GitHub](https://github.com/aubio/aubio) ![](https://shvyac.github.io/b/aubio/aubio.svg))
 - [Frieve's Sound Toolbox](https://github.com/Frieve-A/sound_toolbox) ![](https://shvyac.github.io/b/Frieve-A/sound_toolbox.svg) - Browser-based sound tools by Frieve-A: preview player, ABX tester, digital sampling visualizer, and more.
