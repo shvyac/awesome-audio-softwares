@@ -152,6 +152,7 @@ FX スイート、リスニング向けツール、処理チェーン。
 
 - [Wispr Flow](https://wisprflow.ai/) - あらゆるアプリで音声を整った文章に変換する AI 音声入力。Mac / Windows / iPhone / Android 対応、無料プランあり。*(クローズドソース)*
 - [Speechify](https://speechify.com/) - 60 以上の言語・1,000 以上の音声、速度調整、音声タイピング、OCR スキャンを備えたテキスト読み上げ。Mac / Windows / iOS / Android / ブラウザ拡張に対応。*(クローズドソース)*
+- [VoxtMini](https://actnow.dev/voxtmini) - Apple シリコン Mac 向けのオープンソース音声入力。どのアプリでも話した内容を整えてカーソル位置に入力し、選択した文章の翻訳や書き直しもできる。標準ではローカルモデルで動作し、日本語・英語・中国語に対応。無料。([GitHub](https://github.com/hehehai/VoxtMini))
 
 ---
 
