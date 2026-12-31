@@ -156,6 +156,7 @@ Spectrograms, MIR tools, loudness meters, and review utilities.
 
 - [Wispr Flow](https://wisprflow.ai/) - AI voice dictation that turns speech into polished text in any app; Mac, Windows, iPhone, and Android, with a free tier. *(closed source)*
 - [Speechify](https://speechify.com/) - Text-to-speech reader with 1,000+ voices in 60+ languages, adjustable speed, voice typing, and OCR scanning; Mac, Windows, iOS, Android, and browser extensions. *(closed source)*
+- [VoxtMini](https://actnow.dev/voxtmini) - Open-source voice typing for Apple silicon Macs: speak in any app and cleaned-up text appears at the cursor; it can also translate or rewrite the selected text. Runs on local models by default, in English, Chinese, and Japanese. Free. ([GitHub](https://github.com/hehehai/VoxtMini))
 
 ---
 
