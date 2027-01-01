@@ -152,6 +152,7 @@ FX スイート、リスニング向けツール、処理チェーン。
 
 - [Wispr Flow](https://wisprflow.ai/) - あらゆるアプリで音声を整った文章に変換する AI 音声入力。Mac / Windows / iPhone / Android 対応、無料プランあり。*(クローズドソース)*
 - [Speechify](https://speechify.com/) - 60 以上の言語・1,000 以上の音声、速度調整、音声タイピング、OCR スキャンを備えたテキスト読み上げ。Mac / Windows / iOS / Android / ブラウザ拡張に対応。*(クローズドソース)*
+- [AI Voicer](https://aivoicer.org/) - 200 種類以上の AI 音声と音声クローンに対応し、MP3 または WAV でダウンロードできるブラウザ向けテキスト読み上げツール。*(クローズドソース)*
 
 ---
 

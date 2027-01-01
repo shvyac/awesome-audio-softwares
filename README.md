@@ -156,6 +156,7 @@ Spectrograms, MIR tools, loudness meters, and review utilities.
 
 - [Wispr Flow](https://wisprflow.ai/) - AI voice dictation that turns speech into polished text in any app; Mac, Windows, iPhone, and Android, with a free tier. *(closed source)*
 - [Speechify](https://speechify.com/) - Text-to-speech reader with 1,000+ voices in 60+ languages, adjustable speed, voice typing, and OCR scanning; Mac, Windows, iOS, Android, and browser extensions. *(closed source)*
+- [AI Voicer](https://aivoicer.org/) - Browser-based text-to-speech tool with over 200 AI voices, voice cloning, and MP3 or WAV downloads. *(closed source)*
 
 ---
 
