@@ -85,6 +85,7 @@ FX スイート、リスニング向けツール、処理チェーン。
 - [ZL Equalizer](https://zl-audio.github.io/plugins/zlequalizer2/) - 無料オープンソース（AGPL-3.0）のダイナミックイコライザープラグイン（VST3/AU/LV2/AAX、Windows/macOS/Linux）。([GitHub](https://github.com/ZL-Audio/ZLEqualizer) ![](https://shvyac.github.io/b/ZL-Audio/ZLEqualizer.svg))
 - [Neural Amp Modeler](https://www.neuralampmodeler.com/) - ニューラルネットでギターアンプ/ペダルをキャプチャ・再生する無料オープンソースプラグイン。コミュニティのモデルが豊富。([GitHub](https://github.com/sdatkinson/NeuralAmpModelerPlugin) ![](https://shvyac.github.io/b/sdatkinson/NeuralAmpModelerPlugin.svg))
 - [Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui) ![](https://shvyac.github.io/b/Anjok07/ultimatevocalremovergui.svg) - Demucs や MDX-Net などのモデルを使う AI ステム分離（ボーカル/伴奏/ドラム等）のオープンソース GUI。
+- [Separatit](https://github.com/open-string/Separatit) - パソコンで再生中の音声をボーカル、ベース、ドラム、その他の楽器にリアルタイムで分離する無料のオープンソースミキサー。Apple シリコン搭載 Mac と Windows x64（ベータ版）に対応。
 - [The Infinite Crate](https://magenta.withgoogle.com/infinite-crate) - Google Magenta による、リアルタイム音楽生成モデル Lyria RealTime を DAW に持ち込み、テキストプロンプトからサンプリング素材を生成できるプラグイン（VST3/AU、macOS/Windows）。2026年3月に Apache-2.0 でオープンソース化。([GitHub](https://github.com/magenta/the-infinite-crate) ![](https://shvyac.github.io/b/magenta/the-infinite-crate.svg))
 - ホスト内蔵 FX - 上記 DAW の多くは有用な EQ・ダイナミクス・ディレイ・リバーブを同梱。主要チェーンは耐久性のある公式ドキュメントを優先。
 
